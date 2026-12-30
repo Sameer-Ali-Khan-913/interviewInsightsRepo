@@ -1,0 +1,6 @@
+{
+  "name": "Interview Insights",
+  "description": "Platform sharing real interview experiences and post-joining reality feedback for past and future candidates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
